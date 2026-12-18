@@ -1,7 +1,7 @@
 # Medium staging — ready to publish, NOT published
-# Pavel fresh-eyes review before release. Repo creation blocked 2026-12-18:
-# GitHub App returned 403 on create_repository; intended URL below goes live
-# once repo is created/granted. Do not publish until URL verified live.
+# Pavel fresh-eyes review before release. Repo live and verified 2026-12-18:
+# https://github.com/pashamango/cid-rescue (public, README renders, article
+# link URL verified live, fresh clone byte-identical to local).
 
 **Title:** How to Rescue Your Work From a Computer That Isn't Yours, With One Photograph
 **Subtitle:** Growing Reward is Enough, a priZoner dilemma, and a tiny library that turns a photographed QR into quantum money by protocol
